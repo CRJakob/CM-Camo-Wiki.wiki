@@ -1,5 +1,2 @@
-### Required Programs
-test
-test1
-test2
-### Test big
+### About custom camos
+Custom camos for Combat Master are made by modifying the Game's resources. This is **NOT** bannable as long as you do not create any content that gives you or anyone else an Advantage over someone not using these modifications
