@@ -1,2 +1,6 @@
 ### About custom camos
 Custom camos for Combat Master are made by modifying the Game's resources. This is **NOT** bannable as long as you do not create any content that gives you or anyone else an Advantage over someone not using these modifications
+Creating custom camos is currently only possible on windows, because the neccesary programs are not available on other platforms.
+### Required programs and tools
+The programs required for this process are:
+[Unity Asset Bundle Extractor Avalonia](https://github.com/nesrak1/UABEA)(make sure to download the uabea-windows.zip version)
