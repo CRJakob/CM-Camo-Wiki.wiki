@@ -22,3 +22,5 @@ Another big recommendation but not neccesary is [RenderDoc](https://renderdoc.or
 As an image editor, which is needed, i recommend [Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
 
 For the very advanced guides, [the Unity Editor](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) is required too
+
+### 
