@@ -8,3 +8,9 @@ The programs required for this process are:
 [AssetStudio](https://github.com/zhangjiequan/AssetStudio) Download the .Net6 version                                        
 
 If you do not already have .NET runtime 6 installed, download the installer [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+
+Another big recommendation but not neccesary is [RenderDoc](https://renderdoc.org)
+
+As an image editor, which is needed, i recommend [Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
+
+For the very advanced guides, [the Unity Editor](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) is required too
